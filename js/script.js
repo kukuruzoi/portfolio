@@ -52,18 +52,14 @@ const skills = {
   sortList: function (prop, parentElement) {
     if (this.sortMode == prop) {
       this.data.reverse();
-      console.log("Инвертировали порядок сортировки");
     }
     
     else {
       this.data.sort(getComparer(prop));
       this.sortMode = prop;
-      console.log("Отсортировали данные");
     }
 
     this.generateList(parentElement);
-
-    console.log(this.data);
   },
 };
 
@@ -73,7 +69,7 @@ const skillsBtn = document.querySelector('.skills-button');
 skills.generateList(skillList);
 
 skillsBtn.addEventListener('click', (e) => {
-  let target = e.target;
+  const target = e.target;
 
   if (target.tagName == "BUTTON") {
     switch(target.dataset.type) {
@@ -110,8 +106,6 @@ function getComparer (prop) {
 
 const mainNav = document.querySelector(".main-nav");
 const btnNav = document.querySelector(".nav-btn");
-console.log(mainNav);
-console.log(btnNav);
 
 const menu = {
   close: function () {
@@ -134,7 +128,7 @@ menu.close();
 
 
 btnNav.addEventListener("click", (e) => {
-  let target = e.target;
+  const target = e.target;
 
   if (target.classList.contains("nav-btn_open")) {
     menu.open();
