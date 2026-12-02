@@ -27,6 +27,15 @@ body {
     background-color: var(--bg-color);
 }
 
+.dark-theme {
+    --bg-color: #212121;
+    --txt-color: #CCCCCC;
+}
+
+.dark-theme .social-link {
+    background-color: #CCCCCC;
+}
+
 h1 {
     font-family: "Open Sans", "Arial", sans-serif;
     font-size: 60px;
@@ -192,8 +201,16 @@ footer {
     background-image: url("../img/ContactsIcon.svg");
 }
 
+.dark-theme .contact-link_phone {
+    background-image: url("../img/dark-theme/contactPhoneDark.svg");
+}
+
 .contact-link_mail {
     background-image: url("../img/ContactsIconM.svg");
+}
+
+.dark-theme .contact-link_mail {
+    background-image: url("../img/dark-theme/contactEmailDark.svg");
 }
 
 .user-photo {
