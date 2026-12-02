@@ -137,3 +137,30 @@ btnNav.addEventListener("click", (e) => {
     menu.close();
   }
 });
+
+const switchCheckbox = document.querySelector(".switch-checkbox");
+const body = document.body;
+
+const theme = localStorage.getItem("theme");
+
+if (theme === "light") {
+  switchCheckbox.checked = true;
+  body.classList.remove('dark-theme');
+}
+
+else {
+  switchCheckbox.checked = false;
+  body.classList.add('dark-theme');
+};
+
+switchCheckbox.addEventListener("change", (e) => {
+  if (e.target.checked) {
+    body.classList.remove('dark-theme');
+    localStorage.setItem("theme", "light");
+  }
+  
+  else {
+    body.classList.add('dark-theme');
+    localStorage.setItem("theme", "dark");
+  }
+});
